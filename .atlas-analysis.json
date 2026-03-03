@@ -1,0 +1,157 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "Across Protocol Contracts",
+  "projectDescription": "Smart contract suite enabling instant cross-chain token transfers with optimistic verification.",
+  "theme": "aspen",
+  "primaryColor": "#6366F1",
+  "lightColor": "#818CF8",
+  "darkColor": "#4F46E5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/hub-and-spoke",
+              "concepts/protocol-flow",
+              "concepts/roles",
+              "concepts/cross-chain-ownership"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/overview",
+              "deployment/evm-deployment",
+              "deployment/solana-deployment",
+              "deployment/upgradeability"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/setup",
+              "development/building",
+              "development/testing",
+              "development/writing-tests"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Contract Reference",
+        "groups": [
+          {
+            "group": "Core Contracts",
+            "pages": [
+              "contracts/hubpool",
+              "contracts/spokepool",
+              "contracts/spoke-pool-periphery"
+            ]
+          },
+          {
+            "group": "Chain Adapters",
+            "pages": [
+              "contracts/adapters/overview",
+              "contracts/adapters/arbitrum",
+              "contracts/adapters/optimism",
+              "contracts/adapters/polygon",
+              "contracts/adapters/solana"
+            ]
+          },
+          {
+            "group": "Chain-Specific SpokePools",
+            "pages": [
+              "contracts/spokepools/arbitrum-spokepool",
+              "contracts/spokepools/optimism-spokepool",
+              "contracts/spokepools/polygon-spokepool",
+              "contracts/spokepools/zksync-spokepool"
+            ]
+          },
+          {
+            "group": "Libraries",
+            "pages": [
+              "contracts/libraries/merkle-lib",
+              "contracts/libraries/oft-transport",
+              "contracts/libraries/cctp-adapter"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Operations",
+        "groups": [
+          {
+            "group": "Administration",
+            "pages": [
+              "operations/admin-functions",
+              "operations/upgrading-spokepools",
+              "operations/cross-chain-messages"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "operations/security-practices",
+              "operations/audits",
+              "operations/bug-bounty"
+            ]
+          },
+          {
+            "group": "Monitoring",
+            "pages": [
+              "operations/deployed-contracts",
+              "operations/verification"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Hub-and-spoke architecture with HubPool on L1 and SpokePools on L2s/sidechains",
+    "Optimistic verification using UMA's Optimistic Oracle for dispute resolution",
+    "Multi-chain support with 20+ chain-specific adapters (Arbitrum, Optimism, Polygon, Base, etc.)",
+    "UUPS upgradeable proxy pattern with cross-chain ownership",
+    "Relayer-based fills with merkle proof refunds",
+    "Support for EVM and Solana (SVM) ecosystems",
+    "Circle CCTP integration for cross-chain messaging",
+    "Foundry-based deployment and testing infrastructure"
+  ],
+  "publicApiSurface": [
+    "HubPool.proposeRootBundle()",
+    "HubPool.executeRootBundle()",
+    "HubPool.disputeRootBundle()",
+    "HubPool.relaySpokePoolAdminFunction()",
+    "SpokePool.deposit()",
+    "SpokePool.depositV3()",
+    "SpokePool.fillRelay()",
+    "SpokePool.fillV3Relay()",
+    "SpokePool.executeRelayerRefundLeaf()",
+    "SpokePool.executeSlowRelayLeaf()",
+    "SpokePool.speedUpV3Deposit()",
+    "Chain Adapters: relayMessage(), relayTokens()",
+    "Arbitrum_Adapter",
+    "Optimism_Adapter",
+    "Polygon_Adapter",
+    "Base_Adapter",
+    "ZkStack_Adapter",
+    "Solana_Adapter",
+    "Arbitrum_SpokePool",
+    "Optimism_SpokePool",
+    "Polygon_SpokePool",
+    "ZkSync_SpokePool",
+    "MerkleLib.verifyProof()",
+    "SpokePoolPeriphery (sponsored deposits)"
+  ]
+}
